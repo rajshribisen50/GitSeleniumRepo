@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="TestSuite">
+    <groups>
+    <run>
+        <include name="loginPhonenumber"/>
+    </run>
+    </groups>
+    <test verbose="2" preserve-order="true" name="UserTest">
+        <classes>
+            <class name="UserLoginTest">
+
+            </class>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true" name="SerachTest">
+        <classes>
+            <class name="SerachProductTest">
+
+            </class>
+        </classes>
+    </test>
+
+    <test verbose="1" preserve-order="true" name="ErrorTest">
+        <classes>
+
+            <class name="ErrorHandling">
+            <methods>
+                <include name="ErrorhandleTest"/>
+            </methods>
+        </class>
+        </classes>
+    </test>
+
+</suite>
